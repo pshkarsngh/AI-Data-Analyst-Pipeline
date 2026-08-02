@@ -1,0 +1,601 @@
+review_id,product_category,product_name,rating,review_text,date
+R0022,Sports,Yoga Mat,5,Great value for the price. Very satisfied.,2024-01-01
+R0517,Beauty,Shampoo,1,Terrible customer service and the Shampoo is defective.,2024-01-02
+R0248,Sports,Water Bottle,5,Great value for the price. Very satisfied.,2024-01-02
+R0344,Clothing,Running Shoes,5,Great value for the price. Very satisfied.,2024-01-04
+R0206,Clothing,Cotton T-Shirt,1,Terrible customer service and the Cotton T-Shirt is defective.,2024-01-08
+R0562,Beauty,Shampoo,1,Delivery was late and the Shampoo arrived damaged.,2024-01-08
+R0047,Home & Kitchen,Coffee Maker,5,Love this Coffee Maker! Quality is top-notch.,2024-01-09
+R0559,Clothing,Running Shoes,5,Exactly as described. Fast delivery.,2024-01-10
+R0377,Electronics,Smart Watch,4,Exactly as described. Fast delivery.,2024-01-10
+R0589,Sports,Dumbbell Set,4,Great value for the price. Very satisfied.,2024-01-10
+R0018,Beauty,Shampoo,1,Delivery was late and the Shampoo arrived damaged.,2024-01-12
+R0181,Electronics,Smart Watch,1,Not worth the price. Very disappointed.,2024-01-17
+R0380,Home & Kitchen,Kettle,1,"Poor quality Kettle, broke within a week.",2024-01-17
+R0247,Electronics,Bluetooth Headphones,3,Average Bluetooth Headphones. Does the job but not great.,2024-01-17
+R0584,Home & Kitchen,Air Fryer,4,Great value for the price. Very satisfied.,2024-01-20
+R0502,Beauty,Face Serum,5,Great value for the price. Very satisfied.,2024-01-20
+R0585,Clothing,Cotton T-Shirt,2,Not worth the price. Very disappointed.,2024-01-23
+R0159,Clothing,Denim Jacket,1,,2024-01-23
+R0196,Electronics,Smart Watch,2,Delivery was late and the Smart Watch arrived damaged.,2024-01-27
+R0531,Electronics,Smart Watch,4,Exactly as described. Fast delivery.,2024-01-27
+R0400,Sports,Yoga Mat,2,Not worth the price. Very disappointed.,2024-01-28
+R0303,Home & Kitchen,Kettle,5,Exactly as described. Fast delivery.,2024-01-28
+R0240,Beauty,Face Serum,3,"Decent Face Serum for the price, nothing special.",2024-01-28
+R0087,Beauty,Moisturizer,4,Exactly as described. Fast delivery.,2024-01-28
+R0282,Clothing,Running Shoes,1,Terrible customer service and the Running Shoes is defective.,2024-01-30
+R0469,Clothing,Denim Jacket,5,Love this Denim Jacket! Quality is top-notch.,2024-01-31
+R0184,Sports,Yoga Mat,2,Terrible customer service and the Yoga Mat is defective.,2024-02-01
+R0029,Sports,Yoga Mat,4,"Excellent Yoga Mat, works perfectly. Highly recommend.",2024-02-02
+R0376,Home & Kitchen,Kettle,3,"Decent Kettle for the price, nothing special.",2024-02-02
+R0538,Sports,Yoga Mat,5,"Excellent Yoga Mat, works perfectly. Highly recommend.",2024-02-05
+R0145,Beauty,Shampoo,3,"Okay Shampoo, took long to deliver.",2024-02-07
+R0256,Sports,Dumbbell Set,3,"Okay Dumbbell Set, took long to deliver.",2024-02-07
+R0321,Electronics,Smart Watch,1,Not worth the price. Very disappointed.,2024-02-08
+R0586,Sports,Water Bottle,5,Love this Water Bottle! Quality is top-notch.,2024-02-08
+R0579,Beauty,Shampoo,5,Exactly as described. Fast delivery.,2024-02-08
+R0042,Clothing,Denim Jacket,5,Great value for the price. Very satisfied.,2024-02-10
+R0162,Sports,Dumbbell Set,1,Not worth the price. Very disappointed.,2024-02-10
+R0128,Electronics,Bluetooth Headphones,5,"Excellent Bluetooth Headphones, works perfectly. Highly recommend.",2024-02-11
+R0208,Sports,Water Bottle,3,Average Water Bottle. Does the job but not great.,2024-02-13
+R0250,Sports,Dumbbell Set,5,"Excellent Dumbbell Set, works perfectly. Highly recommend.",2024-02-14
+R0348,Electronics,Laptop Stand,4,"Excellent Laptop Stand, works perfectly. Highly recommend.",2024-02-15
+R0534,Clothing,Denim Jacket,3,Average Denim Jacket. Does the job but not great.,2024-02-15
+R0405,Electronics,Bluetooth Headphones,2,Terrible customer service and the Bluetooth Headphones is defective.,2024-02-15
+R0582,Home & Kitchen,Coffee Maker,4,Love this Coffee Maker! Quality is top-notch.,2024-02-16
+R0473,Clothing,Running Shoes,4,"Excellent Running Shoes, works perfectly. Highly recommend.",2024-02-17
+R0443,Home & Kitchen,Kettle,2,Delivery was late and the Kettle arrived damaged.,2024-02-19
+R0201,Sports,Water Bottle,4,"Excellent Water Bottle, works perfectly. Highly recommend.",2024-02-20
+R0492,Electronics,Laptop Stand,5,Love this Laptop Stand! Quality is top-notch.,2024-02-20
+R0596,Home & Kitchen,Kettle,5,Love this Kettle! Quality is top-notch.,2024-02-21
+R0237,Beauty,Face Serum,3,"Okay Face Serum, took long to deliver.",2024-02-23
+R0466,Clothing,Cotton T-Shirt,4,Exactly as described. Fast delivery.,2024-02-26
+R0152,Beauty,Face Serum,1,"Poor quality Face Serum, broke within a week.",2024-02-27
+R0506,Clothing,Cotton T-Shirt,5,Great value for the price. Very satisfied.,2024-02-27
+R0012,Home & Kitchen,Kettle,1,Not worth the price. Very disappointed.,2024-02-27
+R0218,Beauty,Face Serum,5,Love this Face Serum! Quality is top-notch.,2024-02-27
+R0219,Home & Kitchen,Kettle,5,Exactly as described. Fast delivery.,2024-02-28
+R0338,Electronics,Smart Watch,5,Exactly as described. Fast delivery.,2024-02-29
+R0436,Home & Kitchen,Kettle,4,"Excellent Kettle, works perfectly. Highly recommend.",2024-03-01
+R0319,Beauty,Moisturizer,5,Love this Moisturizer! Quality is top-notch.,2024-03-01
+R0482,Electronics,Bluetooth Headphones,5,Great value for the price. Very satisfied.,2024-03-02
+R0192,Electronics,Smart Watch,4,Love this Smart Watch! Quality is top-notch.,2024-03-02
+R0039,Clothing,Cotton T-Shirt,5,"Excellent Cotton T-Shirt, works perfectly. Highly recommend.",2024-03-03
+R0535,Home & Kitchen,Air Fryer,5,Great value for the price. Very satisfied.,2024-03-04
+R0485,Clothing,Running Shoes,3,"Decent Running Shoes for the price, nothing special.",2024-03-04
+R0416,Beauty,Face Serum,2,Not worth the price. Very disappointed.,2024-03-05
+R0182,Clothing,Denim Jacket,5,Exactly as described. Fast delivery.,2024-03-06
+R0017,Electronics,Bluetooth Headphones,5,Great value for the price. Very satisfied.,2024-03-06
+R0186,Beauty,Face Serum,3,Average Face Serum. Does the job but not great.,2024-03-08
+R0347,Electronics,Laptop Stand,4,"Excellent Laptop Stand, works perfectly. Highly recommend.",2024-03-09
+R0041,Electronics,Laptop Stand,4,Great value for the price. Very satisfied.,2024-03-10
+R0521,Home & Kitchen,Air Fryer,4,Great value for the price. Very satisfied.,2024-03-10
+R0091,Electronics,Smart Watch,5,"Excellent Smart Watch, works perfectly. Highly recommend.",2024-03-11
+R0060,Clothing,Cotton T-Shirt,1,Delivery was late and the Cotton T-Shirt arrived damaged.,2024-03-12
+R0573,Home & Kitchen,Kettle,5,"Excellent Kettle, works perfectly. Highly recommend.",2024-03-13
+R0010,Home & Kitchen,Coffee Maker,5,Great value for the price. Very satisfied.,2024-03-14
+R0044,Clothing,Denim Jacket,5,Love this Denim Jacket! Quality is top-notch.,2024-03-15
+R0073,Clothing,Cotton T-Shirt,4,"Excellent Cotton T-Shirt, works perfectly. Highly recommend.",2024-03-15
+R0513,Sports,Water Bottle,3,"Decent Water Bottle for the price, nothing special.",2024-03-15
+R0285,Home & Kitchen,Air Fryer,5,Exactly as described. Fast delivery.,2024-03-15
+R0524,Electronics,Smart Watch,1,Not worth the price. Very disappointed.,2024-03-16
+R0276,Sports,Dumbbell Set,1,"Poor quality Dumbbell Set, broke within a week.",2024-03-16
+R0369,Clothing,Running Shoes,3,"Decent Running Shoes for the price, nothing special.",2024-03-17
+R0120,Home & Kitchen,Kettle,4,Great value for the price. Very satisfied.,2024-03-17
+R0379,Sports,Yoga Mat,5,Exactly as described. Fast delivery.,2024-03-17
+R0470,Home & Kitchen,Air Fryer,5,"Excellent Air Fryer, works perfectly. Highly recommend.",2024-03-19
+R0394,Electronics,Bluetooth Headphones,5,Exactly as described. Fast delivery.,2024-03-19
+R0241,Beauty,Face Serum,4,Love this Face Serum! Quality is top-notch.,2024-03-24
+R0426,Beauty,Moisturizer,5,Exactly as described. Fast delivery.,2024-03-25
+R0420,Sports,Yoga Mat,3,"Okay Yoga Mat, took long to deliver.",2024-03-27
+R0404,Beauty,Moisturizer,5,Love this Moisturizer! Quality is top-notch.,2024-03-28
+R0249,Sports,Dumbbell Set,4,Exactly as described. Fast delivery.,2024-03-28
+R0191,Home & Kitchen,Coffee Maker,1,Delivery was late and the Coffee Maker arrived damaged.,2024-03-28
+R0520,Electronics,Bluetooth Headphones,4,Love this Bluetooth Headphones! Quality is top-notch.,2024-03-31
+R0211,Electronics,Smart Watch,5,Exactly as described. Fast delivery.,2024-03-31
+R0557,Home & Kitchen,Coffee Maker,3,Average Coffee Maker. Does the job but not great.,2024-04-02
+R0163,Home & Kitchen,Air Fryer,5,Love this Air Fryer! Quality is top-notch.,2024-04-02
+R0016,Sports,Dumbbell Set,5,Great value for the price. Very satisfied.,2024-04-03
+R0440,Home & Kitchen,Air Fryer,3,Average Air Fryer. Does the job but not great.,2024-04-05
+R0599,Home & Kitchen,Air Fryer,3,"Okay Air Fryer, took long to deliver.",2024-04-05
+R0378,Clothing,Cotton T-Shirt,5,Exactly as described. Fast delivery.,2024-04-07
+R0373,Sports,Dumbbell Set,4,Exactly as described. Fast delivery.,2024-04-08
+R0549,Home & Kitchen,Air Fryer,5,Exactly as described. Fast delivery.,2024-04-10
+R0035,Home & Kitchen,Air Fryer,5,"Excellent Air Fryer, works perfectly. Highly recommend.",2024-04-10
+R0173,Sports,Dumbbell Set,2,Not worth the price. Very disappointed.,2024-04-11
+R0544,Beauty,Face Serum,5,Great value for the price. Very satisfied.,2024-04-12
+R0317,Clothing,Cotton T-Shirt,5,Love this Cotton T-Shirt! Quality is top-notch.,2024-04-12
+R0454,Clothing,Denim Jacket,1,Delivery was late and the Denim Jacket arrived damaged.,2024-04-12
+R0151,Clothing,Running Shoes,5,"Excellent Running Shoes, works perfectly. Highly recommend.",2024-04-12
+R0146,Clothing,Running Shoes,3,Average Running Shoes. Does the job but not great.,2024-04-12
+R0595,Clothing,Cotton T-Shirt,2,"Poor quality Cotton T-Shirt, broke within a week.",2024-04-13
+R0001,Electronics,Bluetooth Headphones,1,Not worth the price. Very disappointed.,2024-04-14
+R0222,Home & Kitchen,Kettle,4,Great value for the price. Very satisfied.,2024-04-15
+R0130,Beauty,Face Serum,5,Exactly as described. Fast delivery.,2024-04-17
+R0591,Beauty,Face Serum,5,"Excellent Face Serum, works perfectly. Highly recommend.",2024-04-18
+R0406,Sports,Water Bottle,1,Delivery was late and the Water Bottle arrived damaged.,2024-04-18
+R0158,Home & Kitchen,Air Fryer,3,"Decent Air Fryer for the price, nothing special.",2024-04-19
+R0094,Home & Kitchen,Air Fryer,4,"Excellent Air Fryer, works perfectly. Highly recommend.",2024-04-20
+R0587,Beauty,Moisturizer,5,"Excellent Moisturizer, works perfectly. Highly recommend.",2024-04-20
+R0245,Clothing,Running Shoes,3,"Okay Running Shoes, took long to deliver.",2024-04-23
+R0203,Beauty,Shampoo,5,"Excellent Shampoo, works perfectly. Highly recommend.",2024-04-23
+R0019,Electronics,Laptop Stand,3,Average Laptop Stand. Does the job but not great.,2024-04-24
+R0346,Clothing,Denim Jacket,4,Love this Denim Jacket! Quality is top-notch.,2024-04-25
+R0399,Sports,Yoga Mat,5,Love this Yoga Mat! Quality is top-notch.,2024-04-26
+R0115,Beauty,Shampoo,5,"Excellent Shampoo, works perfectly. Highly recommend.",2024-04-26
+R0137,Home & Kitchen,Kettle,4,Exactly as described. Fast delivery.,2024-04-26
+R0048,Sports,Dumbbell Set,3,"Decent Dumbbell Set for the price, nothing special.",2024-04-28
+R0171,Electronics,Bluetooth Headphones,5,"Excellent Bluetooth Headphones, works perfectly. Highly recommend.",2024-04-28
+R0472,Home & Kitchen,Coffee Maker,5,"Excellent Coffee Maker, works perfectly. Highly recommend.",2024-04-28
+R0132,Sports,Yoga Mat,5,Love this Yoga Mat! Quality is top-notch.,2024-04-28
+R0343,Beauty,Shampoo,5,Great value for the price. Very satisfied.,2024-05-01
+R0109,Home & Kitchen,Kettle,5,Love this Kettle! Quality is top-notch.,2024-05-03
+R0076,Clothing,Running Shoes,5,"Excellent Running Shoes, works perfectly. Highly recommend.",2024-05-04
+R0176,Sports,Water Bottle,5,Exactly as described. Fast delivery.,2024-05-05
+R0167,Sports,Dumbbell Set,4,Exactly as described. Fast delivery.,2024-05-06
+R0555,Home & Kitchen,Air Fryer,3,"Okay Air Fryer, took long to deliver.",2024-05-06
+R0588,Electronics,Bluetooth Headphones,1,Delivery was late and the Bluetooth Headphones arrived damaged.,2024-05-06
+R0238,Beauty,Shampoo,2,"Poor quality Shampoo, broke within a week.",2024-05-07
+R0066,Home & Kitchen,Air Fryer,5,Love this Air Fryer! Quality is top-notch.,2024-05-07
+R0112,Clothing,Denim Jacket,5,"Excellent Denim Jacket, works perfectly. Highly recommend.",2024-05-09
+R0113,Home & Kitchen,Coffee Maker,3,"Okay Coffee Maker, took long to deliver.",2024-05-09
+R0540,Electronics,Smart Watch,4,Great value for the price. Very satisfied.,2024-05-09
+R0497,Electronics,Bluetooth Headphones,3,"Decent Bluetooth Headphones for the price, nothing special.",2024-05-11
+R0274,Electronics,Smart Watch,2,Terrible customer service and the Smart Watch is defective.,2024-05-12
+R0179,Home & Kitchen,Coffee Maker,1,"Poor quality Coffee Maker, broke within a week.",2024-05-13
+R0511,Electronics,Laptop Stand,5,Love this Laptop Stand! Quality is top-notch.,2024-05-13
+R0180,Sports,Dumbbell Set,1,"Poor quality Dumbbell Set, broke within a week.",2024-05-14
+R0232,Electronics,Laptop Stand,1,"Poor quality Laptop Stand, broke within a week.",2024-05-14
+R0445,Beauty,Shampoo,4,Exactly as described. Fast delivery.,2024-05-15
+R0356,Beauty,Face Serum,2,Delivery was late and the Face Serum arrived damaged.,2024-05-17
+R0583,Home & Kitchen,Air Fryer,5,Love this Air Fryer! Quality is top-notch.,2024-05-17
+R0270,Clothing,Running Shoes,4,Exactly as described. Fast delivery.,2024-05-18
+R0590,Home & Kitchen,Air Fryer,2,Terrible customer service and the Air Fryer is defective.,2024-05-20
+R0467,Home & Kitchen,Kettle,1,Not worth the price. Very disappointed.,2024-05-20
+R0494,Sports,Water Bottle,1,"Poor quality Water Bottle, broke within a week.",2024-05-23
+R0409,Electronics,Smart Watch,4,"Excellent Smart Watch, works perfectly. Highly recommend.",2024-05-25
+R0264,Home & Kitchen,Kettle,3,"Okay Kettle, took long to deliver.",2024-05-26
+R0452,Clothing,Denim Jacket,2,Not worth the price. Very disappointed.,2024-05-26
+R0355,Clothing,Running Shoes,5,Great value for the price. Very satisfied.,2024-05-27
+R0393,Beauty,Face Serum,5,Love this Face Serum! Quality is top-notch.,2024-05-29
+R0539,Sports,Water Bottle,3,"Okay Water Bottle, took long to deliver.",2024-05-30
+R0239,Home & Kitchen,Coffee Maker,2,Terrible customer service and the Coffee Maker is defective.,2024-05-30
+R0491,Home & Kitchen,Kettle,1,"Poor quality Kettle, broke within a week.",2024-05-31
+R0541,Electronics,Smart Watch,4,Exactly as described. Fast delivery.,2024-05-31
+R0214,Electronics,Laptop Stand,5,Love this Laptop Stand! Quality is top-notch.,2024-05-31
+R0512,Home & Kitchen,Kettle,4,Love this Kettle! Quality is top-notch.,2024-05-31
+R0226,Electronics,Smart Watch,5,Exactly as described. Fast delivery.,2024-06-02
+R0370,Electronics,Bluetooth Headphones,4,Great value for the price. Very satisfied.,2024-06-03
+R0217,Sports,Water Bottle,1,Terrible customer service and the Water Bottle is defective.,2024-06-03
+R0092,Electronics,Bluetooth Headphones,3,"Decent Bluetooth Headphones for the price, nothing special.",2024-06-05
+R0278,Clothing,Denim Jacket,4,"Excellent Denim Jacket, works perfectly. Highly recommend.",2024-06-05
+R0463,Beauty,Shampoo,2,"Poor quality Shampoo, broke within a week.",2024-06-05
+R0215,Clothing,Cotton T-Shirt,4,Great value for the price. Very satisfied.,2024-06-05
+R0099,Electronics,Smart Watch,3,"Okay Smart Watch, took long to deliver.",2024-06-05
+R0281,Sports,Water Bottle,5,Great value for the price. Very satisfied.,2024-06-06
+R0387,Clothing,Running Shoes,4,Love this Running Shoes! Quality is top-notch.,2024-06-06
+R0402,Beauty,Face Serum,2,Not worth the price. Very disappointed.,2024-06-06
+R0147,Sports,Dumbbell Set,5,Great value for the price. Very satisfied.,2024-06-07
+R0488,Clothing,Cotton T-Shirt,3,"Decent Cotton T-Shirt for the price, nothing special.",2024-06-08
+R0490,Clothing,Denim Jacket,4,Love this Denim Jacket! Quality is top-notch.,2024-06-10
+R0040,Home & Kitchen,Coffee Maker,5,Exactly as described. Fast delivery.,2024-06-10
+R0156,Beauty,Shampoo,2,Delivery was late and the Shampoo arrived damaged.,2024-06-10
+R0444,Electronics,Bluetooth Headphones,1,Delivery was late and the Bluetooth Headphones arrived damaged.,2024-06-10
+R0136,Electronics,Bluetooth Headphones,3,"Okay Bluetooth Headphones, took long to deliver.",2024-06-11
+R0056,Sports,Dumbbell Set,3,"Okay Dumbbell Set, took long to deliver.",2024-06-15
+R0381,Clothing,Running Shoes,4,Exactly as described. Fast delivery.,2024-06-15
+R0527,Sports,Water Bottle,3,"Okay Water Bottle, took long to deliver.",2024-06-17
+R0412,Electronics,Laptop Stand,5,Love this Laptop Stand! Quality is top-notch.,2024-06-17
+R0233,Sports,Dumbbell Set,5,Great value for the price. Very satisfied.,2024-06-18
+R0025,Electronics,Laptop Stand,1,Not worth the price. Very disappointed.,2024-06-18
+R0471,Beauty,Shampoo,5,"Excellent Shampoo, works perfectly. Highly recommend.",2024-06-19
+R0036,Electronics,Laptop Stand,3,"Decent Laptop Stand for the price, nothing special.",2024-06-19
+R0392,Beauty,Shampoo,2,Not worth the price. Very disappointed.,2024-06-22
+R0569,Sports,Water Bottle,1,Terrible customer service and the Water Bottle is defective.,2024-06-23
+R0598,Beauty,Moisturizer,4,"Excellent Moisturizer, works perfectly. Highly recommend.",2024-06-23
+R0460,Home & Kitchen,Coffee Maker,5,Exactly as described. Fast delivery.,2024-06-25
+R0272,Home & Kitchen,Kettle,5,Love this Kettle! Quality is top-notch.,2024-06-27
+R0068,Sports,Yoga Mat,5,Exactly as described. Fast delivery.,2024-06-27
+R0516,Home & Kitchen,Coffee Maker,2,Terrible customer service and the Coffee Maker is defective.,2024-06-28
+R0507,Clothing,Running Shoes,3,Average Running Shoes. Does the job but not great.,2024-06-29
+R0320,Electronics,Laptop Stand,1,"Poor quality Laptop Stand, broke within a week.",2024-06-29
+R0277,Beauty,Shampoo,2,Terrible customer service and the Shampoo is defective.,2024-07-05
+R0034,Electronics,Bluetooth Headphones,4,Exactly as described. Fast delivery.,2024-07-06
+R0268,Beauty,Shampoo,1,Not worth the price. Very disappointed.,2024-07-09
+R0324,Clothing,Cotton T-Shirt,5,Exactly as described. Fast delivery.,2024-07-09
+R0221,Beauty,Shampoo,2,"Poor quality Shampoo, broke within a week.",2024-07-11
+R0143,Home & Kitchen,Air Fryer,1,Delivery was late and the Air Fryer arrived damaged.,2024-07-12
+R0528,Sports,Dumbbell Set,5,"Excellent Dumbbell Set, works perfectly. Highly recommend.",2024-07-13
+R0161,Home & Kitchen,Coffee Maker,2,Terrible customer service and the Coffee Maker is defective.,2024-07-13
+R0580,Sports,Yoga Mat,2,"Poor quality Yoga Mat, broke within a week.",2024-07-14
+R0310,Sports,Dumbbell Set,1,Terrible customer service and the Dumbbell Set is defective.,2024-07-15
+R0325,Electronics,Laptop Stand,5,Love this Laptop Stand! Quality is top-notch.,2024-07-16
+R0295,Home & Kitchen,Air Fryer,4,Exactly as described. Fast delivery.,2024-07-18
+R0365,Clothing,Cotton T-Shirt,5,Exactly as described. Fast delivery.,2024-07-19
+R0395,Home & Kitchen,Air Fryer,3,"Okay Air Fryer, took long to deliver.",2024-07-19
+R0065,Electronics,Laptop Stand,3,"Okay Laptop Stand, took long to deliver.",2024-07-20
+R0417,Sports,Yoga Mat,1,Not worth the price. Very disappointed.,2024-07-20
+R0554,Electronics,Bluetooth Headphones,5,"Excellent Bluetooth Headphones, works perfectly. Highly recommend.",2024-07-22
+R0553,Sports,Dumbbell Set,4,"Excellent Dumbbell Set, works perfectly. Highly recommend.",2024-07-24
+R0397,Home & Kitchen,Air Fryer,5,Great value for the price. Very satisfied.,2024-07-24
+R0026,Home & Kitchen,Kettle,3,Average Kettle. Does the job but not great.,2024-07-24
+R0361,Clothing,Running Shoes,4,Exactly as described. Fast delivery.,2024-07-28
+R0311,Clothing,Denim Jacket,1,Not worth the price. Very disappointed.,2024-07-31
+R0577,Clothing,Denim Jacket,1,"Poor quality Denim Jacket, broke within a week.",2024-08-02
+R0283,Electronics,Bluetooth Headphones,3,"Okay Bluetooth Headphones, took long to deliver.",2024-08-03
+R0069,Sports,Water Bottle,5,"Excellent Water Bottle, works perfectly. Highly recommend.",2024-08-03
+R0049,Electronics,Laptop Stand,2,Terrible customer service and the Laptop Stand is defective.,2024-08-03
+R0013,Clothing,Cotton T-Shirt,3,Average Cotton T-Shirt. Does the job but not great.,2024-08-04
+R0119,Home & Kitchen,Kettle,2,"Poor quality Kettle, broke within a week.",2024-08-04
+R0360,Beauty,Face Serum,3,Average Face Serum. Does the job but not great.,2024-08-04
+R0089,Clothing,Denim Jacket,5,Love this Denim Jacket! Quality is top-notch.,2024-08-04
+R0103,Home & Kitchen,Coffee Maker,4,Love this Coffee Maker! Quality is top-notch.,2024-08-05
+R0453,Electronics,Laptop Stand,1,Not worth the price. Very disappointed.,2024-08-06
+R0045,Electronics,Smart Watch,2,"Poor quality Smart Watch, broke within a week.",2024-08-06
+R0499,Beauty,Shampoo,4,Exactly as described. Fast delivery.,2024-08-07
+R0030,Home & Kitchen,Coffee Maker,5,Love this Coffee Maker! Quality is top-notch.,2024-08-07
+R0244,Beauty,Moisturizer,4,"Excellent Moisturizer, works perfectly. Highly recommend.",2024-08-08
+R0292,Electronics,Bluetooth Headphones,3,"Okay Bluetooth Headphones, took long to deliver.",2024-08-08
+R0188,Beauty,Moisturizer,1,"Poor quality Moisturizer, broke within a week.",2024-08-08
+R0461,Beauty,Face Serum,4,"Excellent Face Serum, works perfectly. Highly recommend.",2024-08-08
+R0199,Electronics,Bluetooth Headphones,2,"Poor quality Bluetooth Headphones, broke within a week.",2024-08-08
+R0359,Sports,Water Bottle,4,"Excellent Water Bottle, works perfectly. Highly recommend.",2024-08-10
+R0561,Home & Kitchen,Air Fryer,3,Average Air Fryer. Does the job but not great.,2024-08-11
+R0002,Sports,Yoga Mat,1,"Poor quality Yoga Mat, broke within a week.",2024-08-11
+R0333,Sports,Dumbbell Set,5,Exactly as described. Fast delivery.,2024-08-11
+R0510,Clothing,Denim Jacket,4,"Excellent Denim Jacket, works perfectly. Highly recommend.",2024-08-12
+R0504,Home & Kitchen,Air Fryer,5,"Excellent Air Fryer, works perfectly. Highly recommend.",2024-08-12
+R0075,Beauty,Shampoo,4,"Excellent Shampoo, works perfectly. Highly recommend.",2024-08-12
+R0085,Home & Kitchen,Air Fryer,3,Average Air Fryer. Does the job but not great.,2024-08-13
+R0364,Home & Kitchen,Coffee Maker,4,Exactly as described. Fast delivery.,2024-08-14
+R0558,Home & Kitchen,Coffee Maker,5,Great value for the price. Very satisfied.,2024-08-14
+R0183,Beauty,Shampoo,2,"Poor quality Shampoo, broke within a week.",2024-08-14
+R0568,Beauty,Shampoo,2,Not worth the price. Very disappointed.,2024-08-15
+R0571,Sports,Yoga Mat,3,Average Yoga Mat. Does the job but not great.,2024-08-15
+R0123,Home & Kitchen,Kettle,1,Not worth the price. Very disappointed.,2024-08-18
+R0117,Electronics,Bluetooth Headphones,5,Exactly as described. Fast delivery.,2024-08-19
+R0375,Electronics,Smart Watch,3,Average Smart Watch. Does the job but not great.,2024-08-19
+R0316,Clothing,Cotton T-Shirt,1,Not worth the price. Very disappointed.,2024-08-19
+R0008,Sports,Dumbbell Set,2,"Poor quality Dumbbell Set, broke within a week.",2024-08-21
+R0059,Clothing,Cotton T-Shirt,3,Average Cotton T-Shirt. Does the job but not great.,2024-08-21
+R0345,Electronics,Smart Watch,5,Exactly as described. Fast delivery.,2024-08-23
+R0028,Beauty,Face Serum,5,"Excellent Face Serum, works perfectly. Highly recommend.",2024-08-23
+R0207,Beauty,Moisturizer,5,Great value for the price. Very satisfied.,2024-08-23
+R0081,Clothing,Denim Jacket,4,"Excellent Denim Jacket, works perfectly. Highly recommend.",2024-08-24
+R0121,Clothing,Cotton T-Shirt,5,Exactly as described. Fast delivery.,2024-08-25
+R0505,Electronics,Smart Watch,5,Exactly as described. Fast delivery.,2024-08-26
+R0178,Clothing,Running Shoes,5,Great value for the price. Very satisfied.,2024-08-26
+R0122,Home & Kitchen,Kettle,4,Exactly as described. Fast delivery.,2024-08-27
+R0265,Sports,Water Bottle,1,"Poor quality Water Bottle, broke within a week.",2024-08-29
+R0432,Home & Kitchen,Air Fryer,3,"Decent Air Fryer for the price, nothing special.",2024-08-30
+R0023,Sports,Dumbbell Set,5,"Excellent Dumbbell Set, works perfectly. Highly recommend.",2024-09-02
+R0105,Clothing,Cotton T-Shirt,5,Exactly as described. Fast delivery.,2024-09-03
+R0305,Clothing,Running Shoes,2,Delivery was late and the Running Shoes arrived damaged.,2024-09-05
+R0177,Beauty,Face Serum,1,"Poor quality Face Serum, broke within a week.",2024-09-06
+R0479,Sports,Yoga Mat,4,Exactly as described. Fast delivery.,2024-09-08
+R0500,Clothing,Denim Jacket,4,Great value for the price. Very satisfied.,2024-09-08
+R0101,Beauty,Shampoo,3,"Okay Shampoo, took long to deliver.",2024-09-08
+R0057,Clothing,Denim Jacket,5,Love this Denim Jacket! Quality is top-notch.,2024-09-11
+R0127,Beauty,Face Serum,1,Delivery was late and the Face Serum arrived damaged.,2024-09-13
+R0050,Home & Kitchen,Coffee Maker,1,Terrible customer service and the Coffee Maker is defective.,2024-09-14
+R0090,Beauty,Shampoo,5,Exactly as described. Fast delivery.,2024-09-15
+R0155,Sports,Water Bottle,4,Great value for the price. Very satisfied.,2024-09-17
+R0190,Beauty,Moisturizer,5,Exactly as described. Fast delivery.,2024-09-18
+R0570,Sports,Yoga Mat,4,Exactly as described. Fast delivery.,2024-09-21
+R0468,Electronics,Bluetooth Headphones,5,Love this Bluetooth Headphones! Quality is top-notch.,2024-09-22
+R0496,Home & Kitchen,Kettle,2,"Poor quality Kettle, broke within a week.",2024-09-22
+R0020,Home & Kitchen,Air Fryer,5,"Excellent Air Fryer, works perfectly. Highly recommend.",2024-09-26
+R0294,Home & Kitchen,Kettle,5,"Excellent Kettle, works perfectly. Highly recommend.",2024-09-27
+R0062,Electronics,Bluetooth Headphones,3,Average Bluetooth Headphones. Does the job but not great.,2024-09-28
+R0259,Home & Kitchen,Coffee Maker,5,Exactly as described. Fast delivery.,2024-09-30
+R0438,Clothing,Running Shoes,5,Great value for the price. Very satisfied.,2024-10-02
+R0487,Beauty,Moisturizer,3,Average Moisturizer. Does the job but not great.,2024-10-05
+R0315,Clothing,Cotton T-Shirt,3,Average Cotton T-Shirt. Does the job but not great.,2024-10-05
+R0600,Home & Kitchen,Air Fryer,5,Exactly as described. Fast delivery.,2024-10-05
+R0323,Sports,Water Bottle,5,Great value for the price. Very satisfied.,2024-10-06
+R0257,Clothing,Denim Jacket,5,"Excellent Denim Jacket, works perfectly. Highly recommend.",2024-10-06
+R0197,Sports,Water Bottle,3,Average Water Bottle. Does the job but not great.,2024-10-06
+R0427,Sports,Yoga Mat,1,Not worth the price. Very disappointed.,2024-10-08
+R0372,Beauty,Face Serum,4,Exactly as described. Fast delivery.,2024-10-08
+R0546,Home & Kitchen,Air Fryer,1,Delivery was late and the Air Fryer arrived damaged.,2024-10-09
+R0079,Clothing,Running Shoes,3,Average Running Shoes. Does the job but not great.,2024-10-10
+R0439,Beauty,Shampoo,5,"Excellent Shampoo, works perfectly. Highly recommend.",2024-10-11
+R0296,Home & Kitchen,Kettle,5,Exactly as described. Fast delivery.,2024-10-13
+R0501,Home & Kitchen,Air Fryer,4,Exactly as described. Fast delivery.,2024-10-13
+R0224,Beauty,Moisturizer,5,Great value for the price. Very satisfied.,2024-10-16
+R0563,Sports,Water Bottle,3,Average Water Bottle. Does the job but not great.,2024-10-16
+R0442,Clothing,Denim Jacket,3,Average Denim Jacket. Does the job but not great.,2024-10-17
+R0279,Home & Kitchen,Coffee Maker,5,Great value for the price. Very satisfied.,2024-10-17
+R0071,Clothing,Running Shoes,5,Great value for the price. Very satisfied.,2024-10-17
+R0234,Beauty,Face Serum,5,Great value for the price. Very satisfied.,2024-10-18
+R0456,Clothing,Cotton T-Shirt,4,"Excellent Cotton T-Shirt, works perfectly. Highly recommend.",2024-10-18
+R0080,Sports,Dumbbell Set,1,Terrible customer service and the Dumbbell Set is defective.,2024-10-19
+R0341,Electronics,Laptop Stand,3,"Decent Laptop Stand for the price, nothing special.",2024-10-20
+R0150,Sports,Yoga Mat,2,Not worth the price. Very disappointed.,2024-10-21
+R0313,Beauty,Shampoo,3,"Decent Shampoo for the price, nothing special.",2024-10-21
+R0284,Sports,Dumbbell Set,2,"Poor quality Dumbbell Set, broke within a week.",2024-10-23
+R0289,Electronics,Smart Watch,4,Great value for the price. Very satisfied.,2024-10-24
+R0391,Sports,Yoga Mat,1,Terrible customer service and the Yoga Mat is defective.,2024-10-25
+R0138,Beauty,Face Serum,2,Not worth the price. Very disappointed.,2024-10-25
+R0435,Sports,Dumbbell Set,2,Not worth the price. Very disappointed.,2024-10-26
+R0260,Electronics,Laptop Stand,5,Exactly as described. Fast delivery.,2024-10-27
+R0007,Sports,Yoga Mat,3,Average Yoga Mat. Does the job but not great.,2024-10-27
+R0106,Beauty,Moisturizer,1,Delivery was late and the Moisturizer arrived damaged.,2024-10-28
+R0187,Clothing,Denim Jacket,2,Terrible customer service and the Denim Jacket is defective.,2024-10-28
+R0067,Home & Kitchen,Kettle,5,Exactly as described. Fast delivery.,2024-10-29
+R0386,Sports,Dumbbell Set,4,Exactly as described. Fast delivery.,2024-10-29
+R0231,Beauty,Face Serum,4,Great value for the price. Very satisfied.,2024-10-29
+R0165,Sports,Water Bottle,3,"Decent Water Bottle for the price, nothing special.",2024-10-29
+R0111,Home & Kitchen,Kettle,1,Terrible customer service and the Kettle is defective.,2024-10-30
+R0529,Beauty,Moisturizer,1,Terrible customer service and the Moisturizer is defective.,2024-10-31
+R0141,Home & Kitchen,Kettle,5,"Excellent Kettle, works perfectly. Highly recommend.",2024-11-01
+R0451,Electronics,Laptop Stand,3,"Decent Laptop Stand for the price, nothing special.",2024-11-02
+R0411,Beauty,Face Serum,5,Exactly as described. Fast delivery.,2024-11-03
+R0205,Electronics,Bluetooth Headphones,4,"Excellent Bluetooth Headphones, works perfectly. Highly recommend.",2024-11-04
+R0096,Clothing,Cotton T-Shirt,2,Not worth the price. Very disappointed.,2024-11-04
+R0280,Electronics,Smart Watch,4,Love this Smart Watch! Quality is top-notch.,2024-11-06
+R0116,Electronics,Smart Watch,4,"Excellent Smart Watch, works perfectly. Highly recommend.",2024-11-07
+R0478,Electronics,Laptop Stand,4,Love this Laptop Stand! Quality is top-notch.,2024-11-07
+R0560,Beauty,Face Serum,1,"Poor quality Face Serum, broke within a week.",2024-11-08
+R0447,Home & Kitchen,Coffee Maker,4,Great value for the price. Very satisfied.,2024-11-08
+R0124,Clothing,Denim Jacket,3,"Decent Denim Jacket for the price, nothing special.",2024-11-10
+R0481,Electronics,Smart Watch,5,Exactly as described. Fast delivery.,2024-11-10
+R0532,Clothing,Cotton T-Shirt,1,"Poor quality Cotton T-Shirt, broke within a week.",2024-11-11
+R0204,Home & Kitchen,Kettle,2,Delivery was late and the Kettle arrived damaged.,2024-11-11
+R0509,Sports,Water Bottle,5,Great value for the price. Very satisfied.,2024-11-12
+R0255,Electronics,Smart Watch,4,Great value for the price. Very satisfied.,2024-11-13
+R0072,Sports,Water Bottle,1,Terrible customer service and the Water Bottle is defective.,2024-11-13
+R0552,Sports,Dumbbell Set,3,"Okay Dumbbell Set, took long to deliver.",2024-11-14
+R0418,Beauty,Face Serum,5,Exactly as described. Fast delivery.,2024-11-16
+R0597,Electronics,Bluetooth Headphones,3,Average Bluetooth Headphones. Does the job but not great.,2024-11-16
+R0290,Beauty,Moisturizer,5,Great value for the price. Very satisfied.,2024-11-16
+R0043,Sports,Yoga Mat,5,Love this Yoga Mat! Quality is top-notch.,2024-11-17
+R0455,Clothing,Cotton T-Shirt,1,Delivery was late and the Cotton T-Shirt arrived damaged.,2024-11-18
+R0486,Beauty,Moisturizer,3,"Decent Moisturizer for the price, nothing special.",2024-11-18
+R0077,Beauty,Face Serum,3,"Okay Face Serum, took long to deliver.",2024-11-20
+R0518,Sports,Dumbbell Set,3,"Okay Dumbbell Set, took long to deliver.",2024-11-21
+R0300,Beauty,Moisturizer,5,Great value for the price. Very satisfied.,2024-11-22
+R0566,Clothing,Cotton T-Shirt,3,"Okay Cotton T-Shirt, took long to deliver.",2024-11-23
+R0271,Electronics,Smart Watch,4,Exactly as described. Fast delivery.,2024-11-23
+R0350,Home & Kitchen,Coffee Maker,3,"Okay Coffee Maker, took long to deliver.",2024-11-24
+R0437,Home & Kitchen,Kettle,4,Great value for the price. Very satisfied.,2024-11-25
+R0327,Electronics,Smart Watch,1,Not worth the price. Very disappointed.,2024-11-27
+R0564,Home & Kitchen,Kettle,5,"Excellent Kettle, works perfectly. Highly recommend.",2024-11-28
+R0200,Beauty,Shampoo,5,Great value for the price. Very satisfied.,2024-11-28
+R0464,Home & Kitchen,Coffee Maker,4,Great value for the price. Very satisfied.,2024-11-30
+R0326,Clothing,Running Shoes,3,Average Running Shoes. Does the job but not great.,2024-12-01
+R0169,Electronics,Laptop Stand,5,"Excellent Laptop Stand, works perfectly. Highly recommend.",2024-12-01
+R0477,Electronics,Smart Watch,5,Exactly as described. Fast delivery.,2024-12-01
+R0328,Clothing,Cotton T-Shirt,5,Great value for the price. Very satisfied.,2024-12-03
+R0108,Beauty,Moisturizer,5,Exactly as described. Fast delivery.,2024-12-04
+R0061,Home & Kitchen,Air Fryer,2,Delivery was late and the Air Fryer arrived damaged.,2024-12-05
+R0547,Beauty,Face Serum,1,Delivery was late and the Face Serum arrived damaged.,2024-12-05
+R0382,Sports,Yoga Mat,2,Delivery was late and the Yoga Mat arrived damaged.,2024-12-05
+R0519,Sports,Yoga Mat,1,"Poor quality Yoga Mat, broke within a week.",2024-12-05
+R0252,Clothing,Running Shoes,2,"Poor quality Running Shoes, broke within a week.",2024-12-06
+R0576,Clothing,Denim Jacket,3,"Decent Denim Jacket for the price, nothing special.",2024-12-06
+R0051,Electronics,Bluetooth Headphones,1,Terrible customer service and the Bluetooth Headphones is defective.,2024-12-07
+R0299,Beauty,Moisturizer,4,"Excellent Moisturizer, works perfectly. Highly recommend.",2024-12-07
+R0225,Beauty,Shampoo,2,"Poor quality Shampoo, broke within a week.",2024-12-08
+R0242,Home & Kitchen,Coffee Maker,5,"Excellent Coffee Maker, works perfectly. Highly recommend.",2024-12-09
+R0086,Beauty,Face Serum,4,Exactly as described. Fast delivery.,2024-12-10
+R0301,Clothing,Denim Jacket,3,"Okay Denim Jacket, took long to deliver.",2024-12-10
+R0514,Home & Kitchen,Kettle,3,Average Kettle. Does the job but not great.,2024-12-10
+R0548,Clothing,Cotton T-Shirt,1,Terrible customer service and the Cotton T-Shirt is defective.,2024-12-11
+R0366,Home & Kitchen,Coffee Maker,5,Great value for the price. Very satisfied.,2024-12-11
+R0526,Clothing,Denim Jacket,5,"Excellent Denim Jacket, works perfectly. Highly recommend.",2024-12-12
+R0033,Beauty,Moisturizer,4,"Excellent Moisturizer, works perfectly. Highly recommend.",2024-12-13
+R0286,Electronics,Bluetooth Headphones,5,Exactly as described. Fast delivery.,2024-12-14
+R0230,Sports,Dumbbell Set,4,Love this Dumbbell Set! Quality is top-notch.,2024-12-15
+R0309,Sports,Dumbbell Set,5,Great value for the price. Very satisfied.,2024-12-16
+R0525,Electronics,Smart Watch,4,Love this Smart Watch! Quality is top-notch.,2024-12-16
+R0449,Electronics,Bluetooth Headphones,1,Delivery was late and the Bluetooth Headphones arrived damaged.,2024-12-17
+R0581,Electronics,Laptop Stand,4,Great value for the price. Very satisfied.,2024-12-18
+R0340,Home & Kitchen,Coffee Maker,1,"Poor quality Coffee Maker, broke within a week.",2024-12-18
+R0251,Beauty,Shampoo,5,"Excellent Shampoo, works perfectly. Highly recommend.",2024-12-19
+R0383,Beauty,Moisturizer,5,"Excellent Moisturizer, works perfectly. Highly recommend.",2024-12-20
+R0480,Clothing,Cotton T-Shirt,3,"Decent Cotton T-Shirt for the price, nothing special.",2024-12-20
+R0410,Home & Kitchen,Air Fryer,5,Great value for the price. Very satisfied.,2024-12-22
+R0556,Electronics,Bluetooth Headphones,4,Exactly as described. Fast delivery.,2024-12-24
+R0434,Clothing,Running Shoes,4,Great value for the price. Very satisfied.,2024-12-25
+R0508,Clothing,Running Shoes,5,Love this Running Shoes! Quality is top-notch.,2024-12-26
+R0084,Sports,Water Bottle,5,Exactly as described. Fast delivery.,2024-12-26
+R0262,Clothing,Running Shoes,4,Exactly as described. Fast delivery.,2024-12-27
+R0055,Electronics,Smart Watch,5,Great value for the price. Very satisfied.,2024-12-28
+R0390,Sports,Water Bottle,4,"Excellent Water Bottle, works perfectly. Highly recommend.",2024-12-28
+R0385,Home & Kitchen,Coffee Maker,1,Delivery was late and the Coffee Maker arrived damaged.,2024-12-30
+R0489,Electronics,Bluetooth Headphones,5,Love this Bluetooth Headphones! Quality is top-notch.,2025-01-01
+R0592,Beauty,Face Serum,1,Terrible customer service and the Face Serum is defective.,2025-01-01
+R0424,Home & Kitchen,Coffee Maker,5,Exactly as described. Fast delivery.,2025-01-02
+R0362,Beauty,Face Serum,1,Terrible customer service and the Face Serum is defective.,2025-01-02
+R0329,Home & Kitchen,Kettle,2,"Poor quality Kettle, broke within a week.",2025-01-03
+R0446,Home & Kitchen,Coffee Maker,3,Average Coffee Maker. Does the job but not great.,2025-01-04
+R0459,Electronics,Bluetooth Headphones,5,"Excellent Bluetooth Headphones, works perfectly. Highly recommend.",2025-01-04
+R0530,Clothing,Cotton T-Shirt,4,Exactly as described. Fast delivery.,2025-01-04
+R0054,Sports,Water Bottle,4,Great value for the price. Very satisfied.,2025-01-08
+R0164,Home & Kitchen,Air Fryer,1,Not worth the price. Very disappointed.,2025-01-09
+R0429,Sports,Water Bottle,5,"Excellent Water Bottle, works perfectly. Highly recommend.",2025-01-10
+R0267,Home & Kitchen,Air Fryer,5,"Excellent Air Fryer, works perfectly. Highly recommend.",2025-01-10
+R0175,Clothing,Denim Jacket,5,Great value for the price. Very satisfied.,2025-01-11
+R0235,Beauty,Face Serum,5,Love this Face Serum! Quality is top-notch.,2025-01-11
+R0331,Sports,Water Bottle,1,"Poor quality Water Bottle, broke within a week.",2025-01-11
+R0195,Clothing,Cotton T-Shirt,1,Not worth the price. Very disappointed.,2025-01-11
+R0302,Sports,Water Bottle,5,Love this Water Bottle! Quality is top-notch.,2025-01-12
+R0107,Clothing,Denim Jacket,2,Terrible customer service and the Denim Jacket is defective.,2025-01-12
+R0053,Sports,Yoga Mat,5,Great value for the price. Very satisfied.,2025-01-13
+R0046,Sports,Dumbbell Set,4,Love this Dumbbell Set! Quality is top-notch.,2025-01-13
+R0172,Electronics,Bluetooth Headphones,3,"Decent Bluetooth Headphones for the price, nothing special.",2025-01-14
+R0174,Beauty,Moisturizer,4,Love this Moisturizer! Quality is top-notch.,2025-01-14
+R0168,Beauty,Shampoo,1,Terrible customer service and the Shampoo is defective.,2025-01-15
+R0572,Home & Kitchen,Coffee Maker,1,Terrible customer service and the Coffee Maker is defective.,2025-01-15
+R0475,Clothing,Denim Jacket,5,Love this Denim Jacket! Quality is top-notch.,2025-01-16
+R0297,Sports,Water Bottle,1,Not worth the price. Very disappointed.,2025-01-17
+R0421,Clothing,Denim Jacket,4,Love this Denim Jacket! Quality is top-notch.,2025-01-17
+R0523,Beauty,Face Serum,3,Average Face Serum. Does the job but not great.,2025-01-19
+R0228,Clothing,Running Shoes,2,"Poor quality Running Shoes, broke within a week.",2025-01-20
+R0354,Sports,Dumbbell Set,1,Delivery was late and the Dumbbell Set arrived damaged.,2025-01-20
+R0358,Home & Kitchen,Coffee Maker,4,Great value for the price. Very satisfied.,2025-01-21
+R0037,Beauty,Shampoo,4,Exactly as described. Fast delivery.,2025-01-23
+R0011,Sports,Water Bottle,4,Great value for the price. Very satisfied.,2025-01-23
+R0102,Electronics,Smart Watch,3,"Decent Smart Watch for the price, nothing special.",2025-01-23
+R0312,Beauty,Shampoo,5,Love this Shampoo! Quality is top-notch.,2025-01-23
+R0396,Beauty,Face Serum,5,"Excellent Face Serum, works perfectly. Highly recommend.",2025-01-24
+R0005,Home & Kitchen,Air Fryer,4,Love this Air Fryer! Quality is top-notch.,2025-01-24
+R0353,Sports,Dumbbell Set,5,Love this Dumbbell Set! Quality is top-notch.,2025-01-25
+R0154,Sports,Water Bottle,1,Not worth the price. Very disappointed.,2025-01-26
+R0450,Electronics,Smart Watch,1,Delivery was late and the Smart Watch arrived damaged.,2025-01-27
+R0074,Beauty,Shampoo,3,"Okay Shampoo, took long to deliver.",2025-01-28
+R0458,Clothing,Running Shoes,4,"Excellent Running Shoes, works perfectly. Highly recommend.",2025-01-30
+R0258,Electronics,Smart Watch,5,Exactly as described. Fast delivery.,2025-01-30
+R0533,Beauty,Shampoo,4,Love this Shampoo! Quality is top-notch.,2025-01-31
+R0083,Home & Kitchen,Kettle,4,"Excellent Kettle, works perfectly. Highly recommend.",2025-02-02
+R0407,Electronics,Bluetooth Headphones,5,Great value for the price. Very satisfied.,2025-02-04
+R0227,Home & Kitchen,Coffee Maker,1,Not worth the price. Very disappointed.,2025-02-05
+R0212,Beauty,Face Serum,5,Exactly as described. Fast delivery.,2025-02-09
+R0339,Sports,Dumbbell Set,1,Terrible customer service and the Dumbbell Set is defective.,2025-02-09
+R0384,Electronics,Bluetooth Headphones,5,"Excellent Bluetooth Headphones, works perfectly. Highly recommend.",2025-02-10
+R0542,Sports,Dumbbell Set,4,"Excellent Dumbbell Set, works perfectly. Highly recommend.",2025-02-10
+R0095,Sports,Yoga Mat,3,"Okay Yoga Mat, took long to deliver.",2025-02-10
+R0166,Home & Kitchen,Coffee Maker,4,"Excellent Coffee Maker, works perfectly. Highly recommend.",2025-02-10
+R0374,Sports,Yoga Mat,5,Love this Yoga Mat! Quality is top-notch.,2025-02-10
+R0148,Electronics,Smart Watch,2,Terrible customer service and the Smart Watch is defective.,2025-02-11
+R0441,Beauty,Moisturizer,2,Terrible customer service and the Moisturizer is defective.,2025-02-11
+R0287,Sports,Yoga Mat,5,Love this Yoga Mat! Quality is top-notch.,2025-02-12
+R0189,Beauty,Shampoo,3,Average Shampoo. Does the job but not great.,2025-02-12
+R0198,Home & Kitchen,Air Fryer,4,Great value for the price. Very satisfied.,2025-02-14
+R0495,Electronics,Bluetooth Headphones,4,Great value for the price. Very satisfied.,2025-02-14
+R0131,Clothing,Denim Jacket,5,Exactly as described. Fast delivery.,2025-02-14
+R0210,Sports,Dumbbell Set,1,Delivery was late and the Dumbbell Set arrived damaged.,2025-02-18
+R0263,Sports,Dumbbell Set,4,"Excellent Dumbbell Set, works perfectly. Highly recommend.",2025-02-19
+R0330,Clothing,Cotton T-Shirt,1,Delivery was late and the Cotton T-Shirt arrived damaged.,2025-02-19
+R0031,Sports,Yoga Mat,1,Delivery was late and the Yoga Mat arrived damaged.,2025-02-20
+R0082,Beauty,Moisturizer,4,Great value for the price. Very satisfied.,2025-02-21
+R0401,Beauty,Moisturizer,5,Love this Moisturizer! Quality is top-notch.,2025-02-22
+R0170,Sports,Yoga Mat,1,Delivery was late and the Yoga Mat arrived damaged.,2025-02-22
+R0545,Electronics,Laptop Stand,1,Terrible customer service and the Laptop Stand is defective.,2025-02-24
+R0032,Clothing,Cotton T-Shirt,5,Exactly as described. Fast delivery.,2025-02-24
+R0153,Home & Kitchen,Air Fryer,4,Great value for the price. Very satisfied.,2025-02-25
+R0483,Clothing,Running Shoes,4,"Excellent Running Shoes, works perfectly. Highly recommend.",2025-02-26
+R0536,Clothing,Running Shoes,1,"Poor quality Running Shoes, broke within a week.",2025-02-27
+R0351,Clothing,Denim Jacket,3,"Okay Denim Jacket, took long to deliver.",2025-02-27
+R0574,Beauty,Face Serum,5,Exactly as described. Fast delivery.,2025-02-27
+R0140,Sports,Yoga Mat,4,Great value for the price. Very satisfied.,2025-02-28
+R0550,Clothing,Cotton T-Shirt,5,Exactly as described. Fast delivery.,2025-03-02
+R0567,Clothing,Running Shoes,5,Exactly as described. Fast delivery.,2025-03-04
+R0003,Clothing,Running Shoes,2,Not worth the price. Very disappointed.,2025-03-05
+R0474,Beauty,Shampoo,4,Great value for the price. Very satisfied.,2025-03-05
+R0004,Clothing,Denim Jacket,2,"Poor quality Denim Jacket, broke within a week.",2025-03-08
+R0422,Clothing,Running Shoes,5,Great value for the price. Very satisfied.,2025-03-09
+R0193,Sports,Water Bottle,1,"Poor quality Water Bottle, broke within a week.",2025-03-09
+R0229,Home & Kitchen,Coffee Maker,2,"Poor quality Coffee Maker, broke within a week.",2025-03-09
+R0157,Electronics,Smart Watch,3,"Okay Smart Watch, took long to deliver.",2025-03-10
+R0430,Sports,Yoga Mat,1,Delivery was late and the Yoga Mat arrived damaged.,2025-03-11
+R0413,Clothing,Running Shoes,5,Great value for the price. Very satisfied.,2025-03-12
+R0261,Home & Kitchen,Coffee Maker,5,Love this Coffee Maker! Quality is top-notch.,2025-03-12
+R0352,Home & Kitchen,Air Fryer,5,Great value for the price. Very satisfied.,2025-03-13
+R0052,Clothing,Running Shoes,3,"Decent Running Shoes for the price, nothing special.",2025-03-13
+R0088,Beauty,Moisturizer,2,"Poor quality Moisturizer, broke within a week.",2025-03-14
+R0015,Clothing,Denim Jacket,5,Love this Denim Jacket! Quality is top-notch.,2025-03-14
+R0433,Clothing,Running Shoes,2,Terrible customer service and the Running Shoes is defective.,2025-03-14
+R0097,Sports,Yoga Mat,2,"Poor quality Yoga Mat, broke within a week.",2025-03-14
+R0209,Beauty,Face Serum,5,"Excellent Face Serum, works perfectly. Highly recommend.",2025-03-15
+R0415,Beauty,Face Serum,2,Not worth the price. Very disappointed.,2025-03-15
+R0118,Sports,Dumbbell Set,5,Exactly as described. Fast delivery.,2025-03-15
+R0414,Beauty,Face Serum,2,Not worth the price. Very disappointed.,2025-03-18
+R0498,Electronics,Smart Watch,4,Exactly as described. Fast delivery.,2025-03-19
+R0578,Clothing,Running Shoes,1,Delivery was late and the Running Shoes arrived damaged.,2025-03-20
+R0063,Electronics,Bluetooth Headphones,1,Terrible customer service and the Bluetooth Headphones is defective.,2025-03-22
+R0064,Sports,Water Bottle,5,Great value for the price. Very satisfied.,2025-03-22
+R0129,Clothing,Denim Jacket,5,Exactly as described. Fast delivery.,2025-03-22
+R0465,Beauty,Moisturizer,2,"Poor quality Moisturizer, broke within a week.",2025-03-23
+R0522,Home & Kitchen,Air Fryer,1,"Poor quality Air Fryer, broke within a week.",2025-03-24
+R0223,Home & Kitchen,Kettle,4,Great value for the price. Very satisfied.,2025-03-24
+R0306,Electronics,Laptop Stand,3,"Decent Laptop Stand for the price, nothing special.",2025-03-27
+R0336,Clothing,Running Shoes,5,Great value for the price. Very satisfied.,2025-03-28
+R0202,Electronics,Smart Watch,5,Exactly as described. Fast delivery.,2025-03-28
+R0134,Beauty,Face Serum,5,Love this Face Serum! Quality is top-notch.,2025-03-28
+R0070,Beauty,Moisturizer,1,Terrible customer service and the Moisturizer is defective.,2025-03-28
+R0388,Beauty,Shampoo,4,"Excellent Shampoo, works perfectly. Highly recommend.",2025-03-31
+R0337,Electronics,Laptop Stand,4,Exactly as described. Fast delivery.,2025-04-01
+R0269,Beauty,Moisturizer,5,"Excellent Moisturizer, works perfectly. Highly recommend.",2025-04-01
+R0078,Beauty,Moisturizer,3,"Okay Moisturizer, took long to deliver.",2025-04-01
+R0342,Beauty,Face Serum,1,Delivery was late and the Face Serum arrived damaged.,2025-04-04
+R0389,Home & Kitchen,Air Fryer,4,"Excellent Air Fryer, works perfectly. Highly recommend.",2025-04-04
+R0216,Electronics,Bluetooth Headphones,3,"Okay Bluetooth Headphones, took long to deliver.",2025-04-04
+R0357,Beauty,Face Serum,5,Love this Face Serum! Quality is top-notch.,2025-04-05
+R0431,Electronics,Laptop Stand,3,"Decent Laptop Stand for the price, nothing special.",2025-04-05
+R0266,Home & Kitchen,Air Fryer,5,"Excellent Air Fryer, works perfectly. Highly recommend.",2025-04-05
+R0493,Home & Kitchen,Air Fryer,3,"Decent Air Fryer for the price, nothing special.",2025-04-08
+R0009,Home & Kitchen,Coffee Maker,3,"Decent Coffee Maker for the price, nothing special.",2025-04-09
+R0332,Sports,Yoga Mat,5,Great value for the price. Very satisfied.,2025-04-10
+R0322,Electronics,Smart Watch,1,"Poor quality Smart Watch, broke within a week.",2025-04-10
+R0139,Sports,Water Bottle,5,Exactly as described. Fast delivery.,2025-04-12
+R0254,Beauty,Moisturizer,4,Great value for the price. Very satisfied.,2025-04-13
+R0575,Electronics,Bluetooth Headphones,5,Great value for the price. Very satisfied.,2025-04-13
+R0246,Home & Kitchen,Coffee Maker,4,"Excellent Coffee Maker, works perfectly. Highly recommend.",2025-04-13
+R0419,Sports,Dumbbell Set,1,"Poor quality Dumbbell Set, broke within a week.",2025-04-13
+R0014,Sports,Water Bottle,5,Exactly as described. Fast delivery.,2025-04-14
+R0006,Electronics,Smart Watch,3,"Okay Smart Watch, took long to deliver.",2025-04-15
+R0367,Home & Kitchen,Air Fryer,3,"Okay Air Fryer, took long to deliver.",2025-04-16
+R0133,Beauty,Moisturizer,3,"Decent Moisturizer for the price, nothing special.",2025-04-18
+R0253,Clothing,Cotton T-Shirt,5,Love this Cotton T-Shirt! Quality is top-notch.,2025-04-20
+R0093,Clothing,Cotton T-Shirt,5,"Excellent Cotton T-Shirt, works perfectly. Highly recommend.",2025-04-21
+R0288,Clothing,Denim Jacket,5,"Excellent Denim Jacket, works perfectly. Highly recommend.",2025-04-22
+R0125,Sports,Water Bottle,3,Average Water Bottle. Does the job but not great.,2025-04-24
+R0363,Home & Kitchen,Air Fryer,5,Exactly as described. Fast delivery.,2025-04-25
+R0243,Clothing,Cotton T-Shirt,5,Exactly as described. Fast delivery.,2025-04-25
+R0293,Sports,Dumbbell Set,5,Love this Dumbbell Set! Quality is top-notch.,2025-04-26
+R0058,Home & Kitchen,Coffee Maker,1,"Poor quality Coffee Maker, broke within a week.",2025-04-26
+R0307,Home & Kitchen,Air Fryer,5,Great value for the price. Very satisfied.,2025-04-27
+R0144,Clothing,Running Shoes,4,Exactly as described. Fast delivery.,2025-04-29
+R0537,Sports,Yoga Mat,1,Delivery was late and the Yoga Mat arrived damaged.,2025-05-01
+R0318,Clothing,Cotton T-Shirt,3,"Decent Cotton T-Shirt for the price, nothing special.",2025-05-02
+R0448,Clothing,Denim Jacket,1,"Poor quality Denim Jacket, broke within a week.",2025-05-03
+R0308,Electronics,Laptop Stand,5,Great value for the price. Very satisfied.,2025-05-04
+R0114,Beauty,Face Serum,3,"Okay Face Serum, took long to deliver.",2025-05-05
+R0314,Electronics,Smart Watch,3,"Okay Smart Watch, took long to deliver.",2025-05-05
+R0275,Sports,Yoga Mat,5,Exactly as described. Fast delivery.,2025-05-05
+R0304,Sports,Dumbbell Set,5,Great value for the price. Very satisfied.,2025-05-06
+R0593,Beauty,Shampoo,4,Exactly as described. Fast delivery.,2025-05-07
+R0371,Electronics,Bluetooth Headphones,4,Love this Bluetooth Headphones! Quality is top-notch.,2025-05-09
+R0408,Beauty,Moisturizer,1,Not worth the price. Very disappointed.,2025-05-09
+R0142,Sports,Water Bottle,3,Average Water Bottle. Does the job but not great.,2025-05-10
+R0100,Beauty,Face Serum,2,Terrible customer service and the Face Serum is defective.,2025-05-10
+R0110,Clothing,Denim Jacket,4,Great value for the price. Very satisfied.,2025-05-10
+R0551,Sports,Water Bottle,4,Exactly as described. Fast delivery.,2025-05-11
+R0135,Electronics,Bluetooth Headphones,5,Great value for the price. Very satisfied.,2025-05-11
+R0024,Electronics,Bluetooth Headphones,3,"Decent Bluetooth Headphones for the price, nothing special.",2025-05-12
+R0515,Home & Kitchen,Air Fryer,5,Great value for the price. Very satisfied.,2025-05-13
+R0038,Electronics,Smart Watch,5,Exactly as described. Fast delivery.,2025-05-13
+R0149,Electronics,Smart Watch,3,"Okay Smart Watch, took long to deliver.",2025-05-14
+R0368,Clothing,Running Shoes,2,Not worth the price. Very disappointed.,2025-05-15
+R0098,Home & Kitchen,Coffee Maker,4,Love this Coffee Maker! Quality is top-notch.,2025-05-16
+R0423,Clothing,Denim Jacket,1,Not worth the price. Very disappointed.,2025-05-16
+R0398,Beauty,Shampoo,5,Exactly as described. Fast delivery.,2025-05-17
+R0185,Electronics,Smart Watch,3,Average Smart Watch. Does the job but not great.,2025-05-17
+R0126,Home & Kitchen,Kettle,5,Love this Kettle! Quality is top-notch.,2025-05-20
+R0594,Home & Kitchen,Coffee Maker,4,"Excellent Coffee Maker, works perfectly. Highly recommend.",2025-05-20
+R0273,Home & Kitchen,Kettle,4,Great value for the price. Very satisfied.,2025-05-20
+R0425,Electronics,Smart Watch,5,Exactly as described. Fast delivery.,2025-05-21
+R0428,Clothing,Running Shoes,5,Exactly as described. Fast delivery.,2025-05-22
+R0160,Beauty,Shampoo,5,"Excellent Shampoo, works perfectly. Highly recommend.",2025-05-23
+R0291,Clothing,Cotton T-Shirt,5,Exactly as described. Fast delivery.,2025-05-24
+R0462,Electronics,Bluetooth Headphones,3,Average Bluetooth Headphones. Does the job but not great.,2025-05-28
+R0503,Beauty,Moisturizer,5,Exactly as described. Fast delivery.,2025-05-29
+R0349,Beauty,Shampoo,4,Great value for the price. Very satisfied.,2025-05-30
+R0335,Home & Kitchen,Coffee Maker,3,"Decent Coffee Maker for the price, nothing special.",2025-06-01
+R0484,Home & Kitchen,Air Fryer,3,"Decent Air Fryer for the price, nothing special.",2025-06-01
+R0403,Beauty,Shampoo,5,Exactly as described. Fast delivery.,2025-06-02
+R0021,Sports,Yoga Mat,5,"Excellent Yoga Mat, works perfectly. Highly recommend.",2025-06-03
+R0194,Electronics,Smart Watch,2,Terrible customer service and the Smart Watch is defective.,2025-06-03
+R0220,Home & Kitchen,Air Fryer,5,"Excellent Air Fryer, works perfectly. Highly recommend.",2025-06-03
+R0457,Electronics,Laptop Stand,3,"Decent Laptop Stand for the price, nothing special.",2025-06-05
+R0298,Home & Kitchen,Kettle,3,"Decent Kettle for the price, nothing special.",2025-06-05
+R0213,Home & Kitchen,Kettle,4,Love this Kettle! Quality is top-notch.,2025-06-06
+R0476,Electronics,Laptop Stand,1,"Poor quality Laptop Stand, broke within a week.",2025-06-12
+R0565,Home & Kitchen,Air Fryer,1,Terrible customer service and the Air Fryer is defective.,2025-06-13
+R0027,Home & Kitchen,Air Fryer,3,"Okay Air Fryer, took long to deliver.",2025-06-13
+R0104,Home & Kitchen,Air Fryer,5,Love this Air Fryer! Quality is top-notch.,2025-06-13
+R0543,Sports,Dumbbell Set,3,"Okay Dumbbell Set, took long to deliver.",2025-06-19
+R0334,Clothing,Running Shoes,1,"Poor quality Running Shoes, broke within a week.",2025-06-24
+R0236,Sports,Dumbbell Set,5,Love this Dumbbell Set! Quality is top-notch.,2025-06-24
